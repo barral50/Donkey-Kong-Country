@@ -1,2 +1,2 @@
 # Donkey-Kong-Country
-A collection of modifications to existing Donkey Kong Country ROM hacks.
+I've made a few modifications so you can experience the mod in a style faithful to the original.
